@@ -8,9 +8,7 @@
 
 ## Скриншот
 
-```
 ![App Screenshot](./example.png)
-```
 
 ---
 
